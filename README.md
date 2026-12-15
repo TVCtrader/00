@@ -23,3 +23,11 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+
+
+## James version｜八字命盤批註錄
+
+- [開啟線上排盤網頁](https://tvctrader.github.io/00/james-version/)
+- [查看網頁原始碼](./james-version/)
+
+命盤儲存在使用者目前的瀏覽器，請定期備份；不會自動同步到 GitHub。
